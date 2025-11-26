@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta de Despedida</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Música -->
+  <audio id="bgMusic" loop>
+    <source src="Bad Bunny (ft. Bomba Estéreo) - Ojitos Lindos (360° Visualizer) ｜ Un Verano Sin Ti.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicBtn" class="music-toggle">🎵 Música</button>
+
+  <header>
+    <h1>Recuerdos en el Viento</h1>
+  </header>
+
+  <main>
+    <div id="sky" class="sky">
+      <img src="LEOYYO.jpg" class="foto-flotante">
+    </div>
+
+    <div class="panel">
+      <p id="score">Recuerdos guardados: 0</p>
+      <p id="collectedText">Recuerdos recogidos: 0</p>
+      <p id="releasedText">Recuerdos soltados: 0</p>
+
+      <button id="spawnBtn" class="btn">🌸 soltar  corazones</button>
+      <button id="releaseBtn" class="btn">🕊️ Soltar recuerdos</button>
+      <button id="openLetter" class="btn special">💌 Leer carta</button>
+    </div>
+
+    <div id="letterPreview" class="letter-preview"></div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn">✖</button>
+      <h2>Mi carta para ti</h2>
+      <p id="fullLetter">
+        Y si llegas abrir esto y lo leas, quiero que sepas que nunca pude odiarte,
+        y que no hablar como antes es una de las cosas que más me duelen.
+        Quiero que sepas que siempre te voy a tener en mi corazón, y si algún día volvemos a hablar,
+        no dudo que tendré la misma sensación del primer día que te conocí.
+        Te estoy esperando, he conocido muchas personas y ninguna se acerca a como eres tú.
+        Hace mucho no te veo, ya no sé cómo eres ahora, pero para mí sigues siendo esa chica dulce
+        que conocí por casualidad y que no ha podido salir de mi mente y corazón...
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

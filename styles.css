@@ -1,0 +1,170 @@
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff94b6, #ff3d6e, #b10036);
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: white;
+}
+
+/* Título */
+header {
+  text-align: center;
+  padding: 20px 0;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+}
+
+/* Cielo */
+.sky {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+/* Panel */
+.panel {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  margin: 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 12px;
+  background: #ffffffaa;
+  color: #4a0023;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: white;
+  transform: scale(1.08);
+}
+
+.special {
+  background: #ffd1e6;
+}
+
+.special:hover {
+  background: #ffffff;
+}
+
+/* Vista previa de la carta */
+.letter-preview {
+  margin: 20px auto;
+  width: 90%;
+  max-width: 400px;
+  min-height: 150px;
+  background: rgba(255,255,255,0.18);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.3);
+  overflow-y: auto;
+}
+
+/* Corazones */
+.heart {
+  position: absolute;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: transform 0.25s;
+}
+
+.heart:hover {
+  transform: scale(1.25);
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  backdrop-filter: blur(4px);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal.show {
+  display: flex;
+}
+
+.modal-content {
+  background: white;
+  color: #4a0023;
+  padding: 22px;
+  width: 80%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+  animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.close-btn {
+  float: right;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Botón música */
+.music-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #ff2d55;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s, background 0.2s;
+  z-index: 999;
+}
+
+.music-toggle:hover {
+  background: #e02246;
+  transform: scale(1.07);
+}
+
+/* FOTO */
+.foto-flotante {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 25px;
+  transform: translate(-50%, -50%);
+  border: 4px solid white;
+  box-shadow: 0 0 20px rgba(255,255,255,0.7);
+  animation: flotar 4s ease-in-out infinite;
+}
+
+@keyframes flotar {
+  0% { transform: translate(-50%, -52%); }
+  50% { transform: translate(-50%, -48%); }
+  100% { transform: translate(-50%, -52%); }
+}
